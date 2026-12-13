@@ -20,3 +20,16 @@ It is debatable whether it
 
 1) should have draws
 2) should have anything permanently attached to the top surface, e.g. a vice
+
+Current bench
+=============
+
+The current bench is 2m by 60cm, approximately 70cm high
+
+
+Available material
+==================
+
+ * 5.5" by 6" by 3950mm (5 pieces)
+ * Assorted dimensions: 5.25" by 4.5" to 5.5" by 6", approximately 1800mm
+ * Whatever is in the wood store
