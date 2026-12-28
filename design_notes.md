@@ -33,3 +33,10 @@ Available material
  * 5.5" by 6" by 3950mm (5 pieces)
  * Assorted dimensions: 5.25" by 4.5" to 5.5" by 6", approximately 1800mm
  * Whatever is in the wood store
+
+Design decsisions post conversation
+===================================
+
+ * It will have retractable feet like the table saw currently has
+ * It will have a wooden lid, rather than a sacrificial surface, a bare surface, or a rubber surface
+ * It will have wooden support struts, running diagonally outwards towards the bottom
