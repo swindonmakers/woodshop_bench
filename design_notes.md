@@ -40,3 +40,20 @@ Design decsisions post conversation
  * It will have retractable feet like the table saw currently has
  * It will have a wooden lid, rather than a sacrificial surface, a bare surface, or a rubber surface
  * It will have wooden support struts, running diagonally outwards towards the bottom
+
+Crossbracing
+============
+
+Option one, steel:
+
+<img width="996" height="510" alt="image" src="https://github.com/user-attachments/assets/96f25562-16b6-47a8-8ce9-1497f66318f2" />
+<img width="748" height="315" alt="image" src="https://github.com/user-attachments/assets/8c48064f-a036-4e06-ae92-fcdc79212c1b" />
+
+
+Option two, wood:
+
+<img width="970" height="454" alt="image" src="https://github.com/user-attachments/assets/0493624c-8317-4319-afa3-a2bbe80ca63b" />
+<img width="970" height="443" alt="image" src="https://github.com/user-attachments/assets/d6ec01d8-10f1-4dfe-b6fe-04dcc6b19f47" />
+
+
+
